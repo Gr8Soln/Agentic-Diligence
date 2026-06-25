@@ -35,6 +35,7 @@ from app.agents.executive_reviewer import executive_reviewer
 from app.agents.market_analyst import market_analyst
 from app.agents.memo_writer import memo_writer
 from app.agents.risk_analyst import risk_analyst
+from app.config.settings import DEFAULT_MODEL
 
 # ── Nested parallel team ───────────────────────────────────────────────────────
 # Reusing the same analyst_team pattern from parallel.py — AgentSpan lets
@@ -47,6 +48,7 @@ analyst_team_nested = Agent(
         "findings with the analysts' reports into a single comprehensive analysis. "
         "Sections: Market, Competitive Landscape, Risk. End with '## Sources'."
     ),
+    model=DEFAULT_MODEL,
     agents=[market_analyst, competitor_analyst, risk_analyst],
     strategy="parallel",
 )

@@ -1,19 +1,6 @@
-"""
-Web research tools backed by the Firecrawl API.
-
-Used by research-oriented agents (Company Researcher, Market Analyst,
-Competitor Analyst, Risk Analyst) to gather live data from the web.
-
-Each tool is decorated with ``@tool(credentials=["FIRECRAWL_API_KEY"])``
-so AgentSpan resolves the API key from the environment at runtime.
-"""
-
 import os
 
 from agentspan.agents import tool
-
-
-# ── Constants ──────────────────────────────────────────────────────────────────
 from app.config.settings import MAX_PAGE_CHARS
 
 

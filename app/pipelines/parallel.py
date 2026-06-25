@@ -35,6 +35,7 @@ from app.agents.executive_reviewer import executive_reviewer
 from app.agents.market_analyst import market_analyst
 from app.agents.memo_writer import memo_writer
 from app.agents.risk_analyst import risk_analyst
+from app.config.settings import DEFAULT_MODEL
 
 # ── Parallel team ──────────────────────────────────────────────────────────────
 # An Agent with `agents=…` and `strategy="parallel"` acts as a
@@ -50,6 +51,7 @@ analyst_team = Agent(
         "resolve any contradictions you spot. End with '## Sources' that consolidates "
         "all cited URLs from the individual analyst reports."
     ),
+    model=DEFAULT_MODEL,
     agents=[market_analyst, competitor_analyst, risk_analyst],
     strategy="parallel",
 )
