@@ -1,5 +1,5 @@
 [project]
-name = "startup-diligence"
+name = "agentic-diligence"
 version = "0.1.0"
 description = "Multi-agent startup due diligence and investment analysis system built with AgentSpan"
 readme = "README.md"

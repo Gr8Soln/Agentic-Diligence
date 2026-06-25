@@ -178,8 +178,8 @@ nested_pipeline = (
 
 ```bash
 # Clone and install
-git clone <repo-url>
-cd startup-diligence
+git clone https://github.com/gr8soln/agentic-diligence
+cd agentic-diligence
 
 # Create a virtual environment
 python -m venv .venv
