@@ -1,7 +1,14 @@
 [project]
-name = "multi-agents-w-agentspan"
+name = "startup-diligence"
 version = "0.1.0"
-description = "Add your description here"
+description = "Multi-agent startup due diligence and investment analysis system built with AgentSpan"
 readme = "README.md"
 requires-python = ">=3.14"
-dependencies = []
+dependencies = [
+    "agentspan>=0.1.10",
+    "firecrawl-py>=1.0",
+    "python-dotenv>=1.1",
+]
+
+[project.scripts]
+diligence = "app.main:main"
